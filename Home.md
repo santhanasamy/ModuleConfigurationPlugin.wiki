@@ -1,5 +1,6 @@
-###ModuleConfigurationPlugin
-# This is my experiment to develop a plugin to configure module's present in the android project in android studio environment.
+# ModuleConfigurationPlugin
+
+This is my experiment to develop a plugin to configure module's present in the android project in android studio environment.
 
 ##Intent
 * Provide easy way to configure modules present in an android application.
