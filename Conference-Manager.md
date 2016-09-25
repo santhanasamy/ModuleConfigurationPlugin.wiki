@@ -10,7 +10,6 @@ MCM is an android application, intended to manage medical conferences happening 
 
 ##External Libraries
 * EventBus - To Communicate with the android components through events.
-* 
 
 ##System Design
 Application has the ability to act as an administrator and normal user based on the user credential.  
