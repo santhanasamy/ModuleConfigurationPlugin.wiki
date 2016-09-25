@@ -3,13 +3,14 @@
 ##Overview
 MCM is an android application, intended to manage medical conferences happening around the world. It will provide options to manager Conference information like add, remove and delete. Doctor's can express or suggest their interest to the MCM-Admin and Doctor's will receive the calendar invites from the MCM to participate in the upcoming conferences.   
 
-##Specifications
-* Android 
-* Admin credentials (username : admin@gmail.com | password : admin123)
+## Android Specifications
+* Compiled SDK Version - 23 (Marshmallow)
+* Minimum android version - 16 (JellyBean)
+* Target android version - 23
 
 ##External Libraries
-* Provide easy way to configure modules present in an android application.
-* P  dependencies in project's __build.gradle__ file.
+* EventBus - To Communicate with the android components through events.
+* 
 
 ##System Design
 Application has the ability to act as an administrator and normal user based on the user credential.  
@@ -22,6 +23,8 @@ Application has the ability to act as an administrator and normal user based on 
   date input (From date and To date) fields in the Conference event creation screen.
 * User credentials are not cached locally. Because of that event time If the app is closed or pressing back button will
   lead to the fresh launch. 
- 
+* Suggesting new topic is not implemented. 
 
+##Note
+Admin credentials (username : admin@gmail.com | password : admin123)
 
