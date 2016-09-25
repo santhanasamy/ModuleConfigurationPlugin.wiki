@@ -5,11 +5,23 @@ MCM is an android application, intended to manage medical conferences happening 
 
 ##Specifications
 * Android 
+* Admin credentials (username : admin@gmail.com | password : admin123)
 
 ##External Libraries
 * Provide easy way to configure modules present in an android application.
 * P  dependencies in project's __build.gradle__ file.
 
-##Goals
 ##System Design
+Application has the ability to act as an administrator and normal user based on the user credential.  
+
+
+##Limitation & Known Issues
+* Administrator and Normal user segregation in implemented based on the __username__, It should be implemented in the 
+  server side to avoid malicious attacks. 
+* As the system specification is not clear about the event duration and data, We didn't apply any constraint on the
+  date input (From date and To date) fields in the Conference event creation screen.
+* User credentials are not cached locally. Because of that event time If the app is closed or pressing back button will
+  lead to the fresh launch. 
+ 
+
 
