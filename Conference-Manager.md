@@ -14,7 +14,11 @@ MCM is an android application, intended to manage medical conferences happening 
 
 ##System Design
 Application has the ability to act as an administrator and normal user based on the user credential.  
+Entire application is divided into two sub modules.
+* MedCore - Ui related implementation are placed under this module.
+* MedService - Non-Ui related implementation like server interaction etc., are placed under this module.
 
+In backend, [Firebase](https://console.firebase.google.com) is used to serve data to the application.
 
 ##Limitation & Known Issues
 * Administrator and Normal user segregation in implemented based on the __username__, It should be implemented in the 
